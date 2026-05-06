@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>User Dashboard</title>
+    <style>
+        body { font-family: sans-serif; margin: 50px; background-color: #f4f4f9; }
+        .card { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #333; }
+        .username { color: #007bff; font-weight: bold; }
+    </style>
+</head>
+<body>
+<div class="card">
+    <h1>Welcome back, <span class="username" th:text="${username}">Guest</span>!</h1>
+    <p>This is your simple project dashboard.</p>
+    <hr>
+    <p>Current Status: <span style="color: green;">Secure</span></p>
+    <button onclick="window.location.href='/change-password'">
+        Change Password
+    </button>
+    <button onclick="window.location.href='/logout'">Logout</button>
+</div>
+</body>
+</html>
